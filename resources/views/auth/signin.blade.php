@@ -37,7 +37,7 @@
             <div class="form-field">
                 <label for="password">Пароль</label>
                 <input id="password" name="password" type="password" autocomplete="new-password"
-                    minlength="8" maxlength="255" required
+                    minlength="8" maxlength="72" required
                     @error('password') aria-invalid="true" aria-describedby="password-error" @else aria-describedby="password-hint" @enderror>
                 @error('password')
                     <p class="field-error" id="password-error">{{ $message }}</p>
@@ -48,5 +48,7 @@
 
             <button class="form-submit" type="submit">Зарегистрироваться</button>
         </form>
+
+        <p class="auth-switch">Уже есть аккаунт? <a href="{{ route('login') }}">Войти</a></p>
     </section>
 @endsection

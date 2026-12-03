@@ -16,7 +16,15 @@
                 <a href="{{ route('articles.index') }}" @if(request()->routeIs('articles.index')) aria-current="page" @endif>Статьи</a>
                 <a href="{{ route('about') }}" @if(request()->routeIs('about')) aria-current="page" @endif>О нас</a>
                 <a href="{{ route('contacts') }}" @if(request()->routeIs('contacts')) aria-current="page" @endif>Контакты</a>
-                <a href="{{ route('signin') }}" @if(request()->routeIs('signin')) aria-current="page" @endif>Регистрация</a>
+                @auth('web')
+                    <form method="post" action="{{ route('logout') }}">
+                        @csrf
+                        <button class="nav-action" type="submit">Выйти</button>
+                    </form>
+                @else
+                    <a href="{{ route('signin') }}" @if(request()->routeIs('signin')) aria-current="page" @endif>Регистрация</a>
+                    <a href="{{ route('login') }}" @if(request()->routeIs('login')) aria-current="page" @endif>Вход</a>
+                @endauth
             </nav>
         </div>
     </header>

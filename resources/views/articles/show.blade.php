@@ -18,15 +18,17 @@
         <h1 id="page-heading">{{ $article->title }}</h1>
         <p class="article-text">{{ $article->body }}</p>
 
-        <div class="article-actions">
-            <a href="{{ route('articles.edit', $article) }}">Редактировать</a>
+        @auth('web')
+            <div class="article-actions">
+                <a href="{{ route('articles.edit', $article) }}">Редактировать</a>
 
-            <form method="post" action="{{ route('articles.destroy', $article) }}"
-                onsubmit="return confirm('Удалить эту статью?')">
-                @csrf
-                @method('DELETE')
-                <button class="delete-action" type="submit">Удалить статью</button>
-            </form>
-        </div>
+                <form method="post" action="{{ route('articles.destroy', $article) }}"
+                    onsubmit="return confirm('Удалить эту статью?')">
+                    @csrf
+                    @method('DELETE')
+                    <button class="delete-action" type="submit">Удалить статью</button>
+                </form>
+            </div>
+        @endauth
     </article>
 @endsection

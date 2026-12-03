@@ -66,14 +66,27 @@ a:focus-visible {
     gap: 0.25rem clamp(0.875rem, 4vw, 2rem);
 }
 
-.site-nav a {
+.site-nav a, .nav-action {
     display: inline-block;
     padding-block: 0.5rem;
     color: var(--muted);
     text-decoration: none;
 }
 
-.site-nav a:hover, .site-nav a[aria-current='page'] {
+.nav-action {
+    padding-inline: 0;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.nav-action:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.site-nav a:hover, .site-nav a[aria-current='page'], .nav-action:hover {
     color: var(--accent);
     text-decoration: underline;
     text-decoration-thickness: 2px;
@@ -236,6 +249,11 @@ p {
 
 .signin h1 {
     font-size: clamp(2.25rem, 7vw, 4rem);
+}
+
+.auth-switch {
+    margin-top: 1.25rem;
+    font-size: 1rem;
 }
 
 .signin-form, .article-form {
