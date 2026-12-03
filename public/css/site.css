@@ -180,19 +180,28 @@ p {
     border-radius: 0.25rem;
 }
 
-.article-toolbar, .article-actions, .article-pagination {
+.article-actions, .article-pagination, .comment-actions {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 0.75rem 1.25rem;
 }
 
-.article-toolbar {
-    justify-content: space-between;
+.article-comments {
+    max-width: 44rem;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
 }
 
-.article-toolbar h1 {
-    margin-bottom: 0;
+.article-comment {
+    margin-bottom: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.article-comment time {
+    margin-inline-start: 0.5rem;
 }
 
 .article-pagination {

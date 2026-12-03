@@ -33,7 +33,9 @@ class ArticleController extends Controller
 
     public function show(Article $article): View
     {
-        return view('articles.show', ['article' => $article]);
+        $comments = $article->comments()->with('author')->oldest('id')->get();
+
+        return view('articles.show', ['article' => $article, 'comments' => $comments]);
     }
 
     public function edit(Article $article): View

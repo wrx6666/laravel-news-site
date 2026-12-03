@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\User;
+use App\Models\Role;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Http\RedirectResponse;
@@ -47,7 +47,7 @@ class AuthController extends Controller
         ]);
 
         try {
-            User::create($validated);
+            Role::query()->where('code', Role::READER)->firstOrFail()->users()->create($validated);
         } catch (UniqueConstraintViolationException) {
             throw ValidationException::withMessages([
                 'email' => 'Пользователь с таким адресом уже зарегистрирован.',

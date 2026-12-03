@@ -17,6 +17,8 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+        $this->call([RoleSeeder::class, ModeratorSeeder::class]);
+
         DB::transaction(function (): void {
             if (Article::query()->doesntExist()) {
                 Article::factory()->count(12)->create();

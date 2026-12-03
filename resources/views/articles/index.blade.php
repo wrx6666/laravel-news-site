@@ -4,12 +4,7 @@
 
 @section('content')
     <section aria-labelledby="page-heading">
-        <div class="article-toolbar">
-            <h1 id="page-heading">Статьи</h1>
-            @auth('web')
-                <a class="form-submit" href="{{ route('articles.create') }}">Новая статья</a>
-            @endauth
-        </div>
+        <h1 id="page-heading">Статьи</h1>
 
         @if (session('status'))
             <p class="status-message" role="status">{{ session('status') }}</p>

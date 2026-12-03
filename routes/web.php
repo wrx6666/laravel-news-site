@@ -2,12 +2,26 @@
 
 use App\Http\Controllers\ArticleController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\CommentController;
 use App\Http\Controllers\MainController;
+use App\Models\Article;
+use Illuminate\Auth\Middleware\Authorize;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [MainController::class, 'index'])->name('home');
 Route::resource('articles', ArticleController::class)
-    ->middlewareFor(['create', 'store', 'edit', 'update', 'destroy'], 'auth:sanctum');
+    ->middlewareFor(['create', 'store'], ['auth:sanctum', Authorize::using('create', Article::class)])
+    ->middlewareFor(['edit', 'update'], ['auth:sanctum', Authorize::using('update', 'article')])
+    ->middlewareFor('destroy', ['auth:sanctum', Authorize::using('delete', 'article')]);
+
+Route::middleware('auth:sanctum')->scopeBindings()->group(function () {
+    Route::resource('articles.comments', CommentController::class)
+        ->only(['store', 'edit', 'update', 'destroy'])
+        ->middlewareFor('store', Authorize::using('comment-on-article', 'article'))
+        ->middlewareFor(['edit', 'update'], Authorize::using('update', 'comment'))
+        ->middlewareFor('destroy', Authorize::using('delete', 'comment'));
+});
+
 Route::get('/galery/{article}', [MainController::class, 'galery'])->whereNumber('article')->name('galery');
 Route::view('/about', 'about')->name('about');
 

@@ -18,17 +18,22 @@
         <h1 id="page-heading">{{ $article->title }}</h1>
         <p class="article-text">{{ $article->body }}</p>
 
-        @auth('web')
+        @canany(['update', 'delete'], $article)
             <div class="article-actions">
-                <a href="{{ route('articles.edit', $article) }}">Редактировать</a>
-
-                <form method="post" action="{{ route('articles.destroy', $article) }}"
-                    onsubmit="return confirm('Удалить эту статью?')">
-                    @csrf
-                    @method('DELETE')
-                    <button class="delete-action" type="submit">Удалить статью</button>
-                </form>
+                @can('update', $article)
+                    <a href="{{ route('articles.edit', $article) }}">Редактировать</a>
+                @endcan
+                @can('delete', $article)
+                    <form method="post" action="{{ route('articles.destroy', $article) }}"
+                        onsubmit="return confirm('Удалить эту статью?')">
+                        @csrf
+                        @method('DELETE')
+                        <button class="delete-action" type="submit">Удалить статью</button>
+                    </form>
+                @endcan
             </div>
-        @endauth
+        @endcanany
+
+        @include('articles.comments.index')
     </article>
 @endsection
