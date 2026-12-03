@@ -3,9 +3,13 @@
 namespace App\Http\Controllers;
 
 use App\Http\Requests\ArticleRequest;
+use App\Mail\ArticlePublished;
 use App\Models\Article;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
+use Illuminate\Support\Facades\Mail;
+use Symfony\Component\Mailer\Exception\TransportExceptionInterface;
+use Symfony\Component\Mime\Exception\RfcComplianceException;
 
 class ArticleController extends Controller
 {
@@ -27,8 +31,17 @@ class ArticleController extends Controller
     public function store(ArticleRequest $request): RedirectResponse
     {
         $article = Article::create($request->validated());
+        $recipient = config('mail.moderator_address') ?: config('site.moderator.email');
+        $status = 'Статья создана.';
 
-        return to_route('articles.show', $article)->with('status', 'Статья создана.');
+        try {
+            Mail::to($recipient)->send(new ArticlePublished($article));
+        } catch (TransportExceptionInterface | RfcComplianceException $exception) {
+            report($exception);
+            $status = 'Статья создана. Не удалось отправить письмо модератору.';
+        }
+
+        return to_route('articles.show', $article)->with('status', $status);
     }
 
     public function show(Article $article): View
