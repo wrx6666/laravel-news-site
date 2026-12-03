@@ -22,12 +22,12 @@ class AuthController extends Controller
         ], [
             'required' => 'Заполните поле «:attribute».',
             'string' => 'Введите текст в поле «:attribute».',
-            'email' => 'Введите корректный email.',
+            'email' => 'Введите корректный адрес электронной почты.',
             'min' => 'Пароль должен содержать не менее :min символов.',
             'max' => 'В поле «:attribute» должно быть не более :max символов.',
         ], [
             'name' => 'Имя',
-            'email' => 'Email',
+            'email' => 'Электронная почта',
             'password' => 'Пароль',
         ]);
 

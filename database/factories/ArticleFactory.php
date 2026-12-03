@@ -17,10 +17,12 @@ class ArticleFactory extends Factory
      */
     public function definition(): array
     {
+        $faker = fake('ru_RU');
+
         return [
-            'title' => $this->faker->sentence(6),
-            'body' => $this->faker->paragraphs(3, true),
-            'published_at' => $this->faker->dateTimeBetween('-2 months', 'now'),
+            'title' => $faker->realText(80),
+            'body' => $faker->realText(480),
+            'published_at' => $faker->dateTimeBetween('-2 months', 'now'),
         ];
     }
 }

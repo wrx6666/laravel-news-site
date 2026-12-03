@@ -1,49 +1,49 @@
 [
   {
     "date": "01.09.2021",
-    "name": "What is Lorem Ipsum?",
+    "name": "Синий спорткар на испытательной трассе",
     "preview_image": "preview_2.jpg",
     "full_image": "full_2.jpeg",
-    "shortDesc": "Lorem Ipsum is simply dummy text of the printing and typesetting industry",
-    "desc": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
+    "shortDesc": "В галерее можно рассмотреть автомобиль на фоне трассы и холмов.",
+    "desc": "На фотографии синий спорткар движется по испытательной трассе. Низкая точка съёмки подчёркивает форму кузова, а перспективные линии дороги ведут взгляд к автомобилю. На полном снимке видны ограждение вдоль трассы и холмы на заднем плане."
   },
   {
     "date": "02.09.2021",
-    "name": "Why do we use it?",
+    "name": "Тигрица с детёнышем в зимнем лесу",
     "preview_image": "preview.jpg",
     "full_image": "full.jpeg",
-    "desc": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like)."
+    "desc": "На зимнем снимке тигрица несёт детёныша по снегу. Полосы на шерсти заметны на светлом фоне, а тёмные камни и деревья обрамляют кадр. Открой полную фотографию, чтобы рассмотреть морду тигрёнка и следы на снегу."
   },
   {
     "date": "03.09.2021",
-    "name": "Where does it come from?",
+    "name": "Как фотография передаёт движение автомобиля",
     "preview_image": "preview_2.jpg",
     "full_image": "full_2.jpeg",
-    "shortDesc": "Contrary to popular belief, Lorem Ipsum is not simply random text",
-    "desc": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of \"de Finibus Bonorum et Malorum\" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, \"Lorem ipsum dolor sit amet..\", comes from a line in section 1.10.32."
+    "shortDesc": "Размытое дорожное полотно усиливает ощущение движения в кадре.",
+    "desc": "Кузов автомобиля хорошо различим, тогда как асфальт на переднем плане размыт. Этот контраст создаёт ощущение движения. В полном кадре заметно, как изгиб дороги и линии ограждения дополняют композицию."
   },
   {
     "date": "15.09.2021",
-    "name": "Where can I get some?",
+    "name": "Что видно на полном снимке тигров",
     "preview_image": "preview.jpg",
     "full_image": "full.jpeg",
-    "shortDesc": "There are many variations of passages of Lorem Ipsum available",
-    "desc": "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition, injected humour, or non-characteristic words etc."
+    "shortDesc": "Крупное изображение помогает заметить детали, которые теряются на миниатюре.",
+    "desc": "На полной фотографии лучше различимы шерсть тигрёнка, узор полос на его лапах и снег на переднем плане. Справа в кадре видны покрытые мхом камни. Эти детали помогают понять, где сделан снимок и что происходило в кадре."
   },
   {
     "date": "28.09.2021",
-    "name": "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+    "name": "Трасса и пейзаж на автомобильной фотографии",
     "preview_image": "preview_2.jpg",
     "full_image": "full_2.jpeg",
-    "shortDesc": "Phasellus non laoreet turpis.",
-    "desc": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus non laoreet turpis. Donec vitae ex vitae lectus euismod sollicitudin. Ut varius vestibulum tortor quis tincidunt. Nullam laoreet, diam a tempus sagittis, neque sem dictum urna, sed congue lacus massa in massa. Curabitur hendrerit venenatis diam, et pretium purus sodales at. Vestibulum laoreet ut tellus ac faucibus. Fusce dictum lobortis lacus, ac bibendum lorem sagittis nec. Praesent vel posuere mi, a ultrices nisi. Morbi egestas quis mauris id viverra. Ut lacus enim, vulputate vitae consectetur faucibus, sollicitudin eu nisl. Proin mollis tincidunt pulvinar. Pellentesque diam elit, finibus id risus in, aliquet accumsan tellus."
+    "shortDesc": "Горизонт и широкий участок дороги задают масштаб снимка.",
+    "desc": "Автомобиль снят на фоне широкой дороги, ограждения и сухой растительности на склоне. Синий кузов выделяется на фоне тёплых оттенков пейзажа. В полном размере можно проследить маршрут дороги от переднего плана до горизонта."
   },
   {
     "date": "02.10.2021",
-    "name": "Curabitur nec suscipit lorem",
+    "name": "Зимние цвета на фотографии животных",
     "preview_image": "preview.jpg",
     "full_image": "full.jpeg",
-    "shortDesc": "Duis sit amet ligula hendrerit, mattis libero vel, facilisis nisi",
-    "desc": "Curabitur nec suscipit lorem. Duis sit amet ligula hendrerit, mattis libero vel, facilisis nisi. Maecenas et urna fermentum, hendrerit quam sed, malesuada velit. Fusce ut nisi varius, sodales tortor in, viverra tellus. Quisque faucibus consectetur volutpat. Donec tincidunt massa justo, vel euismod orci dignissim nec. Sed quis aliquet leo. Duis efficitur eu neque eget congue. Aliquam vehicula interdum ante non sollicitudin. Nam efficitur, nulla vel blandit vehicula, augue justo convallis dui, et bibendum purus dui ac odio. Duis scelerisque elementum felis, sit amet condimentum nibh pellentesque vitae. Mauris sollicitudin vitae mi a sagittis. Proin ac interdum enim."
+    "shortDesc": "Рыжая шерсть и голубые тени на снегу создают цветовой контраст.",
+    "desc": "Основные цвета зимнего снимка видны уже на миниатюре. В полном размере легче заметить переходы от белого снега к голубым теням и оттенки рыжей шерсти. Зелёный мох на камнях добавляет ещё один цветовой акцент."
   }
 ]

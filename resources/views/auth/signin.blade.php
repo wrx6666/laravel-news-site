@@ -25,7 +25,7 @@
             </div>
 
             <div class="form-field">
-                <label for="email">Email</label>
+                <label for="email">Электронная почта</label>
                 <input id="email" name="email" type="email" autocomplete="email" maxlength="255"
                     value="{{ is_string($oldEmail) ? $oldEmail : '' }}" required
                     @error('email') aria-invalid="true" aria-describedby="email-error" @enderror>
