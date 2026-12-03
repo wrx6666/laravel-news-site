@@ -72,6 +72,7 @@ class RoleAuthorizationTest extends TestCase
         $this->deleteJson(route('articles.comments.destroy', [$otherArticle, $comment]))->assertNotFound();
         $this->put(route('articles.comments.update', [$article, $comment]), ['body' => 'Изменённый комментарий'])
             ->assertRedirect(route('articles.show', $article));
+        $this->patch(route('moderation.comments.approve', $comment))->assertRedirect(route('moderation.comments.index'));
         $this->get(route('articles.show', $article))->assertSee('Изменённый комментарий');
         $this->delete(route('articles.comments.destroy', [$article, $comment]))
             ->assertRedirect(route('articles.show', $article));

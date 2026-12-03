@@ -3,8 +3,10 @@
 use App\Http\Controllers\ArticleController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CommentController;
+use App\Http\Controllers\CommentModerationController;
 use App\Http\Controllers\MainController;
 use App\Models\Article;
+use App\Models\Comment;
 use Illuminate\Auth\Middleware\Authorize;
 use Illuminate\Support\Facades\Route;
 
@@ -21,6 +23,13 @@ Route::middleware('auth:sanctum')->scopeBindings()->group(function () {
         ->middlewareFor(['edit', 'update'], Authorize::using('update', 'comment'))
         ->middlewareFor('destroy', Authorize::using('delete', 'comment'));
 });
+
+Route::middleware(['auth:sanctum', Authorize::using('moderate', Comment::class)])
+    ->prefix('moderation/comments')->name('moderation.comments.')->group(function () {
+        Route::get('/', [CommentModerationController::class, 'index'])->name('index');
+        Route::patch('/{comment}/approve', [CommentModerationController::class, 'approve'])->name('approve');
+        Route::patch('/{comment}/reject', [CommentModerationController::class, 'reject'])->name('reject');
+    });
 
 Route::get('/galery/{article}', [MainController::class, 'galery'])->whereNumber('article')->name('galery');
 Route::view('/about', 'about')->name('about');

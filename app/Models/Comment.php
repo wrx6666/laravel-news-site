@@ -9,8 +9,19 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 #[Fillable(['body'])]
 class Comment extends Model
 {
+    public const PENDING = 'pending';
+
+    public const APPROVED = 'approved';
+
+    public const REJECTED = 'rejected';
+
     public function author(): BelongsTo
     {
         return $this->belongsTo(User::class, 'user_id');
+    }
+
+    public function article(): BelongsTo
+    {
+        return $this->belongsTo(Article::class);
     }
 }

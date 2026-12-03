@@ -16,7 +16,7 @@ class CommentController extends Controller
         $comment->author()->associate($request->user());
         $comment->save();
 
-        return to_route('articles.show', $article)->with('status', 'Комментарий добавлен.');
+        return to_route('articles.show', $article)->with('status', 'Комментарий ожидает модерации.');
     }
 
     public function edit(Article $article, Comment $comment): View

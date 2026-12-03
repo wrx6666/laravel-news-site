@@ -1,5 +1,5 @@
 @if ($paginator->hasPages())
-    <nav class="article-pagination" aria-label="Страницы статей">
+    <nav class="article-pagination" aria-label="{{ $label ?? 'Страницы статей' }}">
         @if ($paginator->previousPageUrl())
             <a rel="prev" href="{{ $paginator->previousPageUrl() }}">Назад</a>
         @endif

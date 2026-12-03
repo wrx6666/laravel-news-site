@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Http\Requests\ArticleRequest;
 use App\Mail\ArticlePublished;
 use App\Models\Article;
+use App\Models\Comment;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\Mail;
@@ -46,7 +47,11 @@ class ArticleController extends Controller
 
     public function show(Article $article): View
     {
-        $comments = $article->comments()->with('author')->oldest('id')->get();
+        $comments = $article->comments()
+            ->where('moderation_status', Comment::APPROVED)
+            ->with('author')
+            ->oldest('id')
+            ->get();
 
         return view('articles.show', ['article' => $article, 'comments' => $comments]);
     }

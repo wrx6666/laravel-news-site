@@ -8,6 +8,11 @@ use Illuminate\Auth\Access\Response;
 
 class CommentPolicy
 {
+    public function moderate(User $user): Response
+    {
+        return Response::deny('Проверять комментарии может только модератор.');
+    }
+
     public function update(User $user, Comment $comment): Response
     {
         return Response::deny('Редактировать комментарии может только модератор.');

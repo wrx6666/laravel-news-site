@@ -17,6 +17,9 @@
                 @can('create', \App\Models\Article::class)
                     <a href="{{ route('articles.create') }}" @if(request()->routeIs('articles.create')) aria-current="page" @endif>Создать новость</a>
                 @endcan
+                @can('moderate', \App\Models\Comment::class)
+                    <a href="{{ route('moderation.comments.index') }}" @if(request()->routeIs('moderation.comments.index')) aria-current="page" @endif>Модерация комментариев</a>
+                @endcan
                 <a href="{{ route('about') }}" @if(request()->routeIs('about')) aria-current="page" @endif>О нас</a>
                 <a href="{{ route('contacts') }}" @if(request()->routeIs('contacts')) aria-current="page" @endif>Контакты</a>
                 @auth('web')
